@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Samu's Memories</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500&family=Hind+Siliguri:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="theme-memories">
+
+  <div class="sky" aria-hidden="true">
+    <div id="sky-stars"></div>
+    <img class="sky-gif petal-col" src="assets/gifs/falling-rose-petals.gif" alt="" style="left:4%" loading="lazy">
+    <img class="sky-gif petal-col" src="assets/gifs/falling-rose-petals.gif" alt="" style="left:58%" loading="lazy">
+    <img class="sky-gif sparkle" src="assets/gifs/romantic-sparkles.gif" alt="" loading="lazy">
+  </div>
+  <div class="veil" id="veil"></div>
+
+  <main id="stage" data-page="memories">
+    <div class="stage-inner gallery-grid">
+      <h1 class="pink-cap enter">My Favorite Person ❤️</h1>
+
+      <figure class="frame" id="photoFrame">
+        <img src="assets/img/samu.jpg" alt="Samu" data-fallback="assets/img/samu.jpg" loading="lazy">
+      </figure>
+
+      <figure class="frame frame-b">
+        <img src="assets/img/samu-2.jpg" alt="Samu in a pink saree" data-fallback="assets/img/samu-2.jpg" loading="lazy">
+      </figure>
+
+      <p class="lead-bn">হাজারো সুন্দর জিনিসের ভিড়ে আমার সবচেয়ে প্রিয় দৃশ্যটা তুমি, সামু।</p>
+
+      <div class="seal-wrap">
+        <a class="seal" href="celebration.html">Celebrate Together</a>
+      </div>
+    </div>
+  </main>
+
+  <div class="music-dock" id="musicDock">
+    <button type="button" id="musicPlay" aria-label="Play music" aria-pressed="false">▶</button>
+    <button type="button" id="musicMute" aria-label="Mute music">🔊</button>
+    <span class="label" id="musicLabel">Paused</span>
+  </div>
+  <audio id="bgm" preload="auto" loop src="assets/audio/romantic-piano.mp3"></audio>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
